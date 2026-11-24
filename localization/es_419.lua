@@ -253,11 +253,12 @@ return {
                 },
             },
             -- Mistake: Name changed
+            -- Improved line breaks
             j_card_sharp={
                 name="Fullero",
                 text={
-                    "{X:mult,C:white} X#1#{} multi si",
-                    "se jugó la {C:attention}mano de póker{}",
+                    "{X:mult,C:white} X#1#{} multi si ya se",
+                    "jugó la {C:attention}mano de póker{}",
                     "en esta ronda",
                 },
             },
@@ -354,12 +355,13 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Improved line breaks
             j_constellation={
                 name="Constelación",
                 text={
                     "Este comodín obtiene",
-                    "{X:mult,C:white} X#1# {} multi cada vez",
-                    "que se usa una carta de {C:planet}planeta{}",
+                    "{X:mult,C:white} X#1# {} multi cada vez que",
+                    "se usa una carta de {C:planet}planeta{}",
                     "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
             },
@@ -465,6 +467,16 @@ return {
                     "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
                 },
             },
+            -- Improved line breaks
+            j_faceless={
+                name="Comodín sin cara",
+                text={
+                    "Gana {C:money}#1# ${} si {C:attention}#2#{} o más",
+                    "{C:attention}cartas de figuras{}",
+                    "se descartan",
+                    "al mismo tiempo",
+                },
+            },
             -- Consistency: 1
             j_family={
                 name="La familia",
@@ -511,6 +523,15 @@ return {
                     "{C:red}+#1#{} multi por cada",
                     "carta de {C:purple}tarot{} usada",
                     "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
+                },
+            },
+            -- Improved line breaks
+            j_four_fingers={
+                name="Cuatro dedos",
+                text={
+                    "Los {C:attention}colores{} y",
+                    "las {C:attention}escaleras{} pueden",
+                    "hacerse con {C:attention}4{} cartas",
                 },
             },
             -- Mistake: Name changed
@@ -646,11 +667,13 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Improved line breaks
             j_hologram={
                 name="Holograma",
                 text={
                     "Este comodín obtiene {X:mult,C:white} X#1# {} multi",
-                    "cada vez que agregas una {C:attention}carta de juego{}",
+                    "cada vez que agregas",
+                    "una {C:attention}carta de juego{}",
                     "a tu baraja",
                     "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
