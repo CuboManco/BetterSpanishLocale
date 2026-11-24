@@ -956,13 +956,14 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Added +
             j_square={
                 name="Comodín cuadrado",
                 text={
                     "Este comodín obtiene {C:chips}+#2#{} fichas",
                     "si la mano jugada tiene",
                     "exactamente {C:attention}4{} cartas",
-                    "{C:inactive}(Actual: {C:chips}#1#{C:inactive} fichas)",
+                    "{C:inactive}(Actual: {C:chips}+#1#{C:inactive} fichas)",
                 },
             },
             -- Mistake: bajara -> baraja

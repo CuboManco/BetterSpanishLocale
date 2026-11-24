@@ -1074,6 +1074,16 @@ return {
                     "de la {C:attention}mano de póker{} jugada",
                 },
             },
+            -- Added +
+            j_square={
+                name="Comodín cuadriculado",
+                text={
+                    "Este comodín consigue {C:chips}+#2#{} fichas",
+                    "si la mano jugada tiene",
+                    "{C:attention}4{} cartas justas",
+                    "{C:inactive}(Actual: {C:chips}+#1#{C:inactive} fichas)",
+                },
+            },
             -- Consistency: Xmult
             j_steel_joker={
                 name="Comodín de acero",
