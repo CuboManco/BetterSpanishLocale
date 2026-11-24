@@ -133,6 +133,25 @@ return {
                     "{C:inactive}(Debe haber espacio)",
                 },
             },
+            -- Consistency: multi
+            j_abstract={
+                name="Comodín abstracto",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "carta de {C:attention}comodín{}",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
+                },
+            },
+            -- Consistency: multi
+            j_ancient={
+                name="Comodín antiguo",
+                text={
+                    "Cada carta jugada con el palo",
+                    "{V:1}#2#{} otorga",
+                    "{X:mult,C:white} X#1# {} multi cuando anota,",
+                    "{s:0.8}el palo cambia al final de la ronda",
+                },
+            },
             -- Mistake: Unlock message
             j_arrowhead={
                 name="Punta de flecha",
@@ -166,6 +185,14 @@ return {
                 text={
                     "Cada {C:attention}rey{}",
                     "que tengas en tu mano",
+                    "otorga {X:mult,C:white} X#1# {} multi",
+                },
+            },
+            -- Consistency: multi
+            j_baseball={
+                name="Carta de béisbol",
+                text={
+                    "Cada comodín {C:green}inusual{}",
                     "otorga {X:mult,C:white} X#1# {} multi",
                 },
             },
@@ -487,6 +514,16 @@ return {
                     "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
                 },
             },
+            -- Consistency: multi
+            j_even_steven={
+                name="El par",
+                text={
+                    "Las cartas jugadas",
+                    "de categoría {C:attention}par{} otorgan",
+                    "{C:mult}+#1#{} multi cuando anotan",
+                    "{C:inactive}(10, 8, 6, 4, 2)",
+                },
+            },
             -- Improved line breaks
             j_faceless={
                 name="Comodín sin cara",
@@ -509,6 +546,15 @@ return {
                     "Gana una partida",
                     "sin jugar",
                     "un {E:1,C:attention}póker",
+                },
+            },
+            -- Consistency: multi
+            j_fibonacci={
+                name="Fibonacci",
+                text={
+                    "Cada {C:attention}as{},",
+                    "{C:attention}2{}, {C:attention}3{}, {C:attention}5{} u {C:attention}8{} jugado",
+                    "otorga {C:mult}+#1#{} multi cuando anota",
                 },
             },
             -- Mistake: Name changed
@@ -880,6 +926,15 @@ return {
                     "una {E:1,C:attention}escalera",
                 },
             },
+            -- Consistency: multi
+            j_photograph={
+                name="Fotografía",
+                text={
+                    "La primera carta de {C:attention}figura",
+                    "jugada otorga {X:mult,C:white} X#1# {} multi",
+                    "cuando anota",
+                },
+            },
             -- que tienes en la mano -> que tengas en tu mano
             j_raised_fist={
                 name="Puño elevado",
@@ -887,6 +942,15 @@ return {
                     "Agrega {C:attention}el doble{} de la categoría",
                     "de la carta más {C:attention}baja{}",
                     "que tengas en tu mano a multi",
+                },
+            },
+            -- Consistency: multi
+            j_ramen={
+                name="Ramen",
+                text={
+                    "Multi {X:mult,C:white} X#1# {},",
+                    "pierde {X:mult,C:white} X#2# {} multi",
+                    "por cada {C:attention}carta{} descartada",
                 },
             },
             -- Mistake: Missing space
@@ -993,6 +1057,16 @@ return {
                     "o más",
                 },
             },
+            -- Consistency: multi
+            j_scholar={
+                name="Erudito",
+                text={
+                    "Los {C:attention}ases{} jugados",
+                    "otorgan {C:chips}+#2#{} fichas",
+                    "y {C:mult}+#1#{} multi",
+                    "cuando anotan",
+                },
+            },
             -- Consistency: Capitalization
             j_seance={
                 name="Espiritismo",
@@ -1027,6 +1101,15 @@ return {
                     "Debes tener al menos {C:attention}#1#",
                     "{E:1,C:attention}cartas versátiles{} en",
                     "tu baraja",
+                },
+            },
+            -- Consistency: multi
+            j_smiley={
+                name="Cara sonriente",
+                text={
+                    "Las cartas de {C:attention}figuras{} jugadas",
+                    "otorgan {C:mult}+#1#{} multi",
+                    "cuando anotan",
                 },
             },
             -- Consistency: entre
@@ -1229,6 +1312,15 @@ return {
                     "por cada {C:attention}carta mejorada{} que anote,",
                     "elimina la {C:attention}mejora{} de la carta",
                     "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
+                },
+            },
+            -- Consistency: multi
+            j_walkie_talkie={
+                name="Walkie-talkie",
+                text={
+                    "Cada {C:attention}10{} o {C:attention}4{}",
+                    "jugado otorga {C:chips}+#1#{} fichas",
+                    "y {C:mult}+#2#{} multi cuando anota",
                 },
             },
             -- Mistake: Description was wrong

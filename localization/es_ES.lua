@@ -158,6 +158,25 @@ return {
                     "{C:inactive}(Debe haber espacio)",
                 },
             },
+            -- Consistency: multi
+            j_abstract={
+                name="Comodín abstracto",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "carta de {C:attention}comodín{}",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
+                },
+            },
+            -- Consistency: multi
+            j_ancient={
+                name="Comodín antiguo",
+                text={
+                    "Cada carta jugada con el palo",
+                    "{V:1}#2#{} otorga",
+                    "{X:mult,C:white} X#1# {} multi cuando anota,",
+                    "{s:0.8}el palo cambia al final de la ronda",
+                },
+            },
             -- Mistake: Unlock message
             j_arrowhead={
                 name="Punta de flecha",
@@ -192,6 +211,14 @@ return {
                 text={
                     "Cada {C:attention}rey{}",
                     "que tengas en tu mano",
+                    "otorga {X:mult,C:white} X#1# {} multi",
+                },
+            },
+            -- Consistency: multi
+            j_baseball={
+                name="Carta de béisbol",
+                text={
+                    "Cada comodín {C:green}inusual{}",
                     "otorga {X:mult,C:white} X#1# {} multi",
                 },
             },
@@ -958,6 +985,15 @@ return {
                 },
             },
             -- Consistency: multi
+            j_ramen={
+                name="Ramen",
+                text={
+                    "Multi {X:mult,C:white} X#1# {},",
+                    "pierde {X:mult,C:white} X#2# {} multi",
+                    "por cada {C:attention}carta{} descartada",
+                },
+            },
+            -- Consistency: multi
             j_red_card={
                 name="Tarjeta roja",
                 text={
@@ -1072,6 +1108,20 @@ return {
                     "{C:inactive}(Debe haber espacio)",
                 },
             },
+            -- Consistency: multi
+            j_shoot_the_moon={
+                name="Disparo a la luna",
+                text={
+                    "Cada {C:attention}reina{}",
+                    "que tengas en la mano",
+                    "otorga {C:mult}+#1#{} multi",
+                },
+                unlock={
+                    "Juega todos los {E:1,C:attention}corazones",
+                    "en tu baraja en",
+                    "una sola ronda",
+                },
+            },
             -- Consistency: 1
             j_sly={
                 name="Comodín artero",
@@ -1096,6 +1146,15 @@ return {
                     "Debes tener al menos {C:attention}#1#",
                     "{E:1,C:attention}cartas versátiles{} en",
                     "tu baraja",
+                },
+            },
+            -- Consistency: multi
+            j_smiley={
+                name="Cara sonriente",
+                text={
+                    "Las cartas de {C:attention}figuras{} jugadas",
+                    "otorgan {C:mult}+#1#{} multi",
+                    "cuando anotan",
                 },
             },
             -- aumento -> aumentar
@@ -1161,13 +1220,14 @@ return {
                 },
             },
             -- Mistake: Missing "demás"
+            -- Consistency: multi
             j_swashbuckler={
                 name="Aventurero",
                 text={
                     "Añade al multi el valor de venta",
                     "de todos los demás",
                     "{C:attention}comodines{} que tengas",
-                    "{C:inactive}(Actual: {C:mult}+#1#{C:inactive} de multi)",
+                    "{C:inactive}(Actual: {C:mult}+#1#{C:inactive} multi)",
                 },
                 unlock={
                     "Vende un total de",
@@ -1313,6 +1373,15 @@ return {
                     "por cada {C:attention}carta mejorada{} que anote",
                     "y elimina la {C:attention}mejora de la carta",
                     "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
+                },
+            },
+            -- Consistency: multi
+            j_walkie_talkie={
+                name="Walkie-talkie",
+                text={
+                    "Cada {C:attention}10{} o {C:attention}4{}",
+                    "jugado otorga {C:chips}+#1#{} fichas",
+                    "y {C:mult}+#2#{} multi cuando anota",
                 },
             },
             -- Mistake: Description was wrong
