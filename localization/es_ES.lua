@@ -2438,6 +2438,13 @@ return {
             -- Mistake: Aumentador -> Gran aumento
             ante_upper="¡Gran aumento de apuesta inicial!",
         },
+        challenge_names={
+            -- Mistake: Name changed
+                -- Original was "Retirada de cinco cartas", which is a wrong translation
+                -- Could translate it as "Póker tapado" or "Póker cerrado", but I don't know how standard these terms are
+                -- Decided to leave it as "Póker de 5 cartas", which is explicit and describes the challenge directly
+            c_five_card_1="Póker de 5 cartas",
+        },
         dictionary={
             -- Mistake: Omitir ciega -> Recompensa al omitir
             b_skip_reward="Recompensa al omitir",
