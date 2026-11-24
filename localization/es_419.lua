@@ -1906,8 +1906,23 @@ return {
             deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
         },
         v_text={
+            ch_c_all_eternal={
+                "Todos los comodines son {C:eternal}eternos{}",
+            },
             ch_c_flipped_cards={
                 "{C:green}1 de cada #1#{} cartas se sacan boca abajo",
+            },
+            ch_c_inflation={
+                "Eleva los precios {C:money}1 ${} permanentemente por cada compra",
+            },
+            ch_c_minus_hand_size_per_X_dollar={
+                "{C:red}-1{} de tamaño de mano por cada {C:money}#1# ${} que tengas",
+            },
+            ch_c_no_extra_hand_money={
+                "Las {C:blue}manos{} extra ya no generan dinero",
+            },
+            ch_m_joker_slots={
+                "{C:attention}#1#{} ranuras de comodín",
             },
         },
     },

@@ -2243,24 +2243,35 @@ return {
             deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
         },
         v_text={
-            -- Consistency: $
+            ch_c_all_eternal={
+                "Todos los comodines son {C:eternal}eternos{}",
+            },
             ch_c_discard_cost={
                 "Cada descarte cuesta {C:money}#1#····${}",
             },
             ch_c_flipped_cards={
                 "{C:green}1 de cada #1#{} cartas se sacan boca abajo",
             },
-            -- Consistency: $
             ch_c_inflation={
-                "Eleva los precios en {C:money}1····${} para cada compra de forma permanente",
+                "Eleva los precios {C:money}1····${} permanentemente por cada compra",
             },
-            -- Consistency: $
             ch_c_minus_hand_size_per_X_dollar={
-                "Tienes {C:red}-1{} cartas en la mano por cada {C:money}#1#····${} que tengas",
+                "Sujeta {C:red}-1{} cartas en la mano por cada {C:money}#1#····${} que tengas",
             },
-            -- Consistency: $
+            ch_c_no_extra_hand_money={
+                "Las {C:blue}manos{} extra ya no generan dinero",
+            },
+            ch_c_set_eternal_ante={
+                "Al derrotar al jefe de apuesta inicial {C:attention}#1#{}, todos los comodines se vuelven {C:attention}eternos",
+            },
+            ch_c_set_joker_slots_ante={
+                "Al derrotar al jefe de apuesta inicial {C:attention}#1#{}, las ranuras de comodín pasan a {C:attention}0",
+            },
             ch_m_dollars={
                 "Empieza con {C:money}#1#····$",
+            },
+            ch_m_joker_slots={
+                "{C:attention}#1#{} ranuras de comodín",
             },
         },
     },
