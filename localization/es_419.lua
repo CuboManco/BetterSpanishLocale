@@ -1816,6 +1816,14 @@ return {
             },
         },
         Tag={
+            -- Mistake: Missing "mega"
+            tag_buffoon={
+                name="Etiqueta de bufón",
+                text={
+                    "Otorga gratis un",
+                    "{C:attention}paquete de bufón mega",
+                },
+            },
             -- Mistake: planet -> spectral
             tag_ethereal={
                 name="Etiqueta etérea",
@@ -1859,6 +1867,14 @@ return {
                     "El siguiente comodín de edición base",
                     "de la tienda es gratuito",
                     "y se vuelve {C:dark_edition}polícromo",
+                },
+            },
+            -- Consistency: megapaquete estándar -> paquete estándar mega
+            tag_standard={
+                name="Etiqueta estándar",
+                text={
+                    "Otorga gratis un",
+                    "{C:attention}paquete estándar mega",
                 },
             },
         },

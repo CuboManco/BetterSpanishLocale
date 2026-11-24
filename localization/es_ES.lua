@@ -1886,6 +1886,14 @@ return {
             },
         },
         Tag={
+            -- Mistake: Missing "mega"
+            tag_buffoon={
+                name="Etiqueta de bufón",
+                text={
+                    "Otorga gratis un",
+                    "{C:attention}paquete de bufón mega",
+                },
+            },
             -- Consistency: $
             tag_d_six={
                 name="Etiqueta D6",
