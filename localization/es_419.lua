@@ -84,6 +84,15 @@ return {
             },
         },
         Enhanced={
+            -- Consistency: entre
+            m_glass={
+                name="Carta de vidrio",
+                text={
+                    "{X:mult,C:white} X#1# {} multi",
+                    "Probabilidad de {C:green}#2# entre #3#{}",
+                    "de destruir la carta",
+                },
+            },
             -- Consistency: $
             m_gold={
                 name="Carta de oro",
