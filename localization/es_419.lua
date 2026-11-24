@@ -860,6 +860,17 @@ return {
                     "de otorgar {C:money}#1# ${}",
                 },
             },
+            -- Consistency: Actual
+            j_ride_the_bus={
+                name="Al autobús",
+                text={
+                    "Este comodín obtiene {C:mult}+#1#{} multi",
+                    "por mano {C:attention}consecutiva{}",
+                    "jugada sin",
+                    "una carta de {C:attention}figura{} con puntuación",
+                    "{C:inactive}(Actual: {C:mult}+#2#{C:inactive} multi)",
+                },
+            },
             -- Mistake: Extra space
             j_riff_raff={
                 name="La chusma",
@@ -1010,6 +1021,16 @@ return {
                     "{C:inactive}(Actual: {X:red,C:white} X#1# {C:inactive} multi)",
                 },
             },
+            -- Consistency: Actual
+            j_stone={
+                name="Comodín de piedra",
+                text={
+                    "Otorga {C:chips}+#1#{} fichas por",
+                    "cada {C:attention}carta de piedra",
+                    "en tu {C:attention}baraja completa",
+                    "{C:inactive}(Actual: {C:chips}+#2#{C:inactive} fichas)",
+                },
+            },
             -- tamaño -> de tamaño
             j_stuntman={
                 name="Doble de riesgo",
@@ -1021,6 +1042,21 @@ return {
                     "En una mano,",
                     "gana al menos",
                     "{E:1,C:attention}#1#{} fichas",
+                },
+            },
+            -- Consistency: Actual
+            j_swashbuckler={
+                name="Aventurero",
+                text={
+                    "Agrega el valor de venta",
+                    "de todos los demás",
+                    "{C:attention}comodines{} que posees a multi",
+                    "{C:inactive}(Actual: {C:mult}+#1#{C:inactive} multi)",
+                },
+                unlock={
+                    "Vende un total de",
+                    "{C:attention,E:1}#1#{} cartas de comodín",
+                    "{C:inactive}(#2#)",
                 },
             },
             -- Consistency: Actual
