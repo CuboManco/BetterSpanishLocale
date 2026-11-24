@@ -1668,7 +1668,7 @@ return {
                 text={
                     "Agrega un {C:blue}sello azul{}",
                     "a {C:attention}1{} carta seleccionada",
-                    "de tu mano al azar",
+                    "de tu mano",
                 },
             },
             -- Consistency: $
