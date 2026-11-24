@@ -1941,6 +1941,8 @@ return {
             ["Flush Five"]="Quintilla de color",
         },
         v_dictionary={
+            -- Mistake: Russian text
+            a_mult="+#1# multi",
             deck_preview_wheel_plural="Las cantidades pueden ser inferiores debido a las #1# cartas sacadas boca abajo",
             deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
             -- Consistency: $
