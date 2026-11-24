@@ -648,7 +648,7 @@ return {
                 },
                 unlock={
                     "Derrota a una ciega jefe",
-                    "con una {E:1,C:attention}#1#",
+                    "con una {E:1,C:attention}carta más alta",
                 },
             },
             -- Consistency: Actual
@@ -820,12 +820,12 @@ return {
                 text={
                     "{X:mult,C:white} X#1#{} multi",
                     "si la mano contiene",
-                    "una {C:attention}#2#",
+                    "una {C:attention}escalera",
                 },
                 unlock={
                     "Gana una partida",
                     "sin jugar",
-                    "una {E:1,C:attention}#1#",
+                    "una {E:1,C:attention}escalera",
                 },
             },
             -- que tienes en la mano -> que tengas en tu mano
@@ -1063,12 +1063,12 @@ return {
                 text={
                     "{X:mult,C:white} X#1#{} multi",
                     "si la mano contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}color",
                 },
                 unlock={
                     "Gana una partida",
                     "sin jugar",
-                    "un {E:1,C:attention}#1#",
+                    "un {E:1,C:attention}color",
                 },
             },
             -- Mistake: Trailing ","
@@ -1089,12 +1089,12 @@ return {
                 text={
                     "{X:mult,C:white} X#1#{} multi",
                     "si la mano contiene",
-                    "una {C:attention}#2#",
+                    "una {C:attention}tercia",
                 },
                 unlock={
                     "Gana una partida",
                     "sin jugar",
-                    "una {E:1,C:attention}#1#",
+                    "una {E:1,C:attention}tercia",
                 },
             },
             -- al jugar -> jugando
