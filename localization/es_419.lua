@@ -1580,10 +1580,11 @@ return {
         },
         Tag={
             -- Mistake: Wording
+            -- Consistency: próximo -> siguiente
             tag_foil={
                 name="Etiqueta laminada",
                 text={
-                    "El próximo comodín de edición base",
+                    "El siguiente comodín de edición base",
                     "de la tienda es gratuito",
                     "y se vuelve {C:dark_edition}laminado",
                 },
@@ -1676,12 +1677,13 @@ return {
                 },
             },
             -- Mistake: times more often
+            -- Consistency: #1#X -> #1# X
             v_glow_up={
                 name="Brillo",
                 text={
                     "Las cartas {C:dark_edition}laminadas{}, {C:dark_edition}holográficas{}",
                     "y {C:dark_edition}polícromas{}",
-                    "aparecen {C:attention}#1#X{} más a menudo",
+                    "aparecen {C:attention}#1# X{} más a menudo",
                 },
                 unlock={
                     "Debes tener al menos {C:attention}#1#",
@@ -1700,12 +1702,13 @@ return {
                 },
             },
             -- Mistake: times more often
+            -- Consistency: #1#X -> #1# X
             v_hone={
                 name="Perfección",
                 text={
                     "Las cartas {C:dark_edition}laminadas{}, {C:dark_edition}holográficas{}",
                     "y {C:dark_edition}polícromas{}",
-                    "aparecen {C:attention}#1#X{} más a menudo",
+                    "aparecen {C:attention}#1# X{} más a menudo",
                 },
             },
             -- Replaced non-breaking space by regular space (font does not render them)
