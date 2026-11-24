@@ -963,11 +963,12 @@ return {
                 },
             },
             -- Mistake: Name changed. Translation refers to "Ring Master"
+            -- Mistake: aparecen -> aparecer
             j_ring_master={
                 name="Hombre espectáculo",
                 text={
                     "Las cartas de {C:attention}comodines{}, {C:tarot}tarot{}, {C:planet}planetas{}",
-                    "y {C:spectral}espectrales{} pueden aparecen",
+                    "y {C:spectral}espectrales{} pueden aparecer",
                     "varias veces",
                 },
                 unlock={
@@ -1473,7 +1474,7 @@ return {
             },
             -- Consistency: Pegatina
             white_sticker={
-                name="Pegatina blanco",
+                name="Pegatina blanca",
                 text={
                     "Usaste este comodín",
                     "para ganar en la dificultad",
@@ -1503,6 +1504,7 @@ return {
                 },
             },
             -- Mistake: lvl. moved to front
+            -- Mistake: Duplicated "y"
             -- Consistency: Aumenta
             c_eris={
                 name="Eris",
@@ -1510,7 +1512,7 @@ return {
                     "{S:0.8}({S:0.8,V:1}nvl. #1#{S:0.8}){} Aumenta de nivel",
                     "{C:attention}#2#",
                     "{C:mult}+#3#{} multi y",
-                    "y {C:chips}+#4#{} fichas",
+                    "{C:chips}+#4#{} fichas",
                 },
             },
             -- Consistency: Aumenta
@@ -2045,6 +2047,7 @@ return {
                 },
             },
             -- Mistake: times more often
+            -- Mistake: Missing "de"
             v_planet_tycoon={
                 name="Magnate de planetas",
                 text={
@@ -2054,7 +2057,7 @@ return {
                 },
                 unlock={
                     "Compra un total",
-                    "{C:attention}#1# cartas de {C:planet}planeta{}",
+                    "de {C:attention}#1# cartas de {C:planet}planeta{}",
                     "en la tienda",
                     "{C:inactive}(#2#)",
                 },

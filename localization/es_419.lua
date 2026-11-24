@@ -151,13 +151,14 @@ return {
                     "otorga {X:mult,C:white} X#1# {} multi",
                 },
             },
+            -- Mistake: picas -> espadas
             -- Consistency: Capitalization
             j_blackboard={
                 name="Pizarrón",
                 text={
                     "{X:red,C:white} X#1# {} multi si todas",
                     "las cartas en tu mano",
-                    "son {C:spades}picas{} o {C:clubs}tréboles{}",
+                    "son {C:spades}espadas{} o {C:clubs}tréboles{}",
                 },
             },
             -- Mistake: Unlock message
@@ -502,13 +503,14 @@ return {
                 },
             },
             -- Mistake: picas -> espadas
+            -- Mistake: Suit names in plural
             j_flower_pot={
                 name="Florero",
                 text={
                     "{X:mult,C:white} X#1# {} multi si la mano",
                     "de póker contiene una",
-                    "carta de {C:diamonds}diamante{}, una carta de {C:clubs}trébol{},",
-                    "una carta de {C:hearts}corazón{} y una carta de {C:spades}espadas{}",
+                    "carta de {C:diamonds}diamantes{}, una carta de {C:clubs}tréboles{},",
+                    "una carta de {C:hearts}corazones{} y una carta de {C:spades}espadas{}",
                 },
                 unlock={
                     "Llega a la apuesta inicial",
@@ -866,11 +868,12 @@ return {
             },
             -- Mistake: Name changed. Translation refers to "Ring Master"
             -- Mistake: "Planets" missing
+            -- Mistake: aparecen -> aparecer
             j_ring_master={
                 name="Hombre espectáculo",
                 text={
                     "Las cartas de {C:attention}comodines{}, {C:tarot}tarot{}, {C:planet}planetas{}",
-                    "y {C:spectral}espectrales{} pueden aparecen",
+                    "y {C:spectral}espectrales{} pueden aparecer",
                     "varias veces",
                 },
                 unlock={
@@ -988,7 +991,7 @@ return {
                 text={
                     "Otorga {X:mult,C:white} X#1# {} multi",
                     "por cada {C:attention}carta de acero",
-                    "en tu {C:attention}baaja completa",
+                    "en tu {C:attention}baraja completa",
                     "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
             },
@@ -1328,7 +1331,7 @@ return {
             },
             -- Consistency: Pegatina
             white_sticker={
-                name="Pegatina blanco",
+                name="Pegatina blanca",
                 text={
                     "Usaste este comodín",
                     "para ganar en la dificultad",
@@ -1357,6 +1360,7 @@ return {
                     "{C:chips}+#4#{} fichas",
                 },
             },
+            -- Mistake: Duplicated "y"
             -- Consistency: Aumenta
             c_eris={
                 name="Eris",
@@ -1364,7 +1368,7 @@ return {
                     "{S:0.8}({S:0.8,V:1}nvl. #1#{S:0.8}){} Aumenta de nivel",
                     "{C:attention}#2#",
                     "{C:mult}+#3#{} multi y",
-                    "y {C:chips}+#4#{} fichas",
+                    "{C:chips}+#4#{} fichas",
                 },
             },
             -- Consistency: Aumenta
@@ -1772,6 +1776,7 @@ return {
                 },
             },
             -- Mistake: times more often
+            -- Mistake: Missing "de"
             v_planet_tycoon={
                 name="Magnate de planetas",
                 text={
@@ -1781,7 +1786,7 @@ return {
                 },
                 unlock={
                     "Compra un total",
-                    "{C:attention}#1# cartas de {C:planet}planeta{}",
+                    "de {C:attention}#1# cartas de {C:planet}planeta{}",
                     "en la tienda",
                     "{C:inactive}(#2#)",
                 },
