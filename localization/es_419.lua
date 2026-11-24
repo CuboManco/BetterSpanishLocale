@@ -1823,31 +1823,70 @@ return {
             },
         },
         Tarot={
+            -- Consistency: Lowercase enhancement name
+            c_chariot={
+                name="El carro",
+                text={
+                    "Mejora {C:attention}#1#{} carta",
+                    "seleccionada a",
+                    "{C:attention}carta de acero",
+                },
+            },
+            -- Consistency: Lowercase enhancement name
+            c_devil={
+                name="El diablo",
+                text={
+                    "Mejora {C:attention}#1#{} carta",
+                    "seleccionada a",
+                    "{C:attention}carta de oro",
+                },
+            },
             -- Consistency: formatting
+            -- Mistake: #2#s -> cartas multi (it showed "Carta multis")
             c_empress={
                 name="La emperatriz",
                 text={
                     "Mejora {C:attention}#1#{} cartas",
                     "seleccionadas a",
-                    "{C:attention}#2#s",
+                    "{C:attention}cartas multi",
                 },
             },
             -- Consistency: formatting
+            -- Mistake: Singular -> plural
             c_heirophant={
                 name="El hierofante",
                 text={
                     "Mejora {C:attention}#1#{} cartas",
                     "seleccionadas a",
-                    "{C:attention}#2#",
+                    "{C:attention}cartas adicionales",
+                },
+            },
+            -- Consistency: Lowercase enhancement name
+            c_justice={
+                name="La justicia",
+                text={
+                    "Mejora {C:attention}#1#{} carta",
+                    "seleccionada a",
+                    "{C:attention}carta de vidrio",
+                },
+            },
+            -- Consistency: Lowercase enhancement name
+            c_lovers={
+                name="Los enamorados",
+                text={
+                    "Mejora {C:attention}#1#{} carta",
+                    "seleccionada a",
+                    "{C:attention}carta versátil",
                 },
             },
             -- Consistency: formatting
+            -- Mistake: Singular -> plural
             c_magician={
                 name="El mago",
                 text={
                     "Mejora {C:attention}#1#{} cartas",
                     "seleccionadas a",
-                    "{C:attention}#2#",
+                    "{C:attention}cartas de la suerte",
                 },
             },
             -- Consistency: Actual
@@ -1858,6 +1897,15 @@ return {
                     "de todos los comodines",
                     "actuales {C:inactive}(Máx. de {C:money}#1# ${}{C:inactive})",
                     "{C:inactive}(Actual: {C:money}#2# ${}{C:inactive})",
+                },
+            },
+            -- Consistency: Lowercase enhancement name
+            c_tower={
+                name="La torre",
+                text={
+                    "Mejora {C:attention}#1#{} carta",
+                    "seleccionada a",
+                    "{C:attention}carta de piedra",
                 },
             },
             -- Mistake: General phrasing
