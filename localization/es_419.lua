@@ -124,7 +124,7 @@ return {
                     "{C:chips}+#1#{} fichas cuando anotan",
                 },
                 unlock={
-                    "Debes tener al menos {E:1,C:atmtention}#1#",
+                    "Debes tener al menos {E:1,C:attention}#1#",
                     "cartas con el palo de {E:1,C:attention}#2#",
                     "en tu baraja",
                 },
@@ -782,7 +782,7 @@ return {
                     "por {C:attention}mano{} consecutiva jugada",
                     "sin jugar",
                     "tu {C:attention}mano de póker{} más jugada",
-                    "(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
+                    "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
             },
             -- Mistake: Unlock message

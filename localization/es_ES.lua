@@ -164,11 +164,12 @@ return {
                 },
             },
             -- Mistake: Added missing space on unlock condition
+            -- Mistake: "en" was highlighted
             j_astronomer={
                 name="Astrónomo",
                 text={
                     "Todas las cartas de {C:planet}planeta{} y",
-                    "{C:planet}paquetes celestiales{C:attention} en",
+                    "{C:planet}paquetes celestiales{} en",
                     "la tienda son {C:attention}gratis",
                 },
                 unlock={
