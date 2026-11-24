@@ -559,11 +559,12 @@ return {
             -- Mistake: Name changed
             -- Mistake: de -> al
             -- Consistency: $
+            -- Mistake: a cada -> de cada
             j_gift={
                 name="Tarjeta de regalo",
                 text={
                     "Agrega {C:money}#1# ${} al {C:attention}valor de venta",
-                    "a cada {C:attention}comodín{} y",
+                    "de cada {C:attention}comodín{} y",
                     "cada carta {C:attention}consumible{}",
                     "al final de la ronda",
                 },
@@ -774,6 +775,19 @@ return {
                     "Derrota a una ciega jefe",
                     "en {E:1,C:attention}1 mano{} sin usar",
                     "ningún descarte",
+                },
+            },
+            -- Mistake: descarte -> descartes
+            j_merry_andy={
+                name="Andy el alegre",
+                text={
+                    "{C:red}+#1#{} descartes",
+                    "cada ronda,",
+                    "{C:red}#2#{} tamaño de la mano",
+                },
+                unlock={
+                    "Gana una partida en {E:1,C:attention}#1#",
+                    "rondas o menos",
                 },
             },
             -- Improved line breaks
@@ -1109,6 +1123,7 @@ return {
                 },
             },
             -- Consistency: $
+            -- Mistake: contiene -> contenga
             j_ticket={
                 name="Boleto dorado",
                 text={
@@ -1117,7 +1132,7 @@ return {
                 },
                 unlock={
                     "Juega una mano de 5 cartas",
-                    "que contiene solo",
+                    "que contenga solo",
                     "cartas de {C:attention,E:1}oro{}",
                 },
             },
@@ -1379,6 +1394,15 @@ return {
                     "para agregar a tu baraja",
                 },
             },
+            -- Mistake: Debilitada -> Debilitado (it applies to jokers)
+            perishable={
+                name="Perecedero",
+                text={
+                    "Debilitado luego de",
+                    "{C:attention}#1#{} rondas",
+                    "{C:inactive}({C:attention}#2#{C:inactive} restantes)",
+                },
+            },
             -- Mistake: negro -> morado ; Para -> para
             -- Consistency: Pegatina
             purple_sticker={
@@ -1565,6 +1589,16 @@ return {
                     "Agrega {C:dark_edition}negativo{}",
                     "a un {C:attention}comodín al azar,",
                     "{C:red}-1{} de tamaño de mano",
+                },
+            },
+            -- Mistake: Singular -> plural
+            c_incantation={
+                name="Encantamiento",
+                text={
+                    "Destruye {C:attention}1{} carta",
+                    "de tu mano al azar, agrega {C:attention}#1#",
+                    "cartas {C:attention}mejoradas numeradas",
+                    "a tu mano al azar",
                 },
             },
             -- Mistake: Remove "al azar"
@@ -1939,11 +1973,18 @@ return {
             b_skip_reward="Recompensa al omitir",
             -- Mistake: "de baraja" -> "con barajas"
             k_deck_stake_wins="Victorias de pozo con barajas",
+            -- Mistake: Piedras -> piedra
+            k_plus_stone="+1 piedra",
 
             -- Mistake: "Round score" are two different lines, where "Round" is regular k_round.
             -- A Lovely patch to replace k_round with k_upper_round so it can be translated separately 
             k_upper_round="Puntuación",
             k_lower_score="de ronda",
+            -- Mistake: Se -> se
+            ml_unlock_all_trophies={
+                "¡ATENCIÓN! Si desbloqueas la colección completa,",
+                "se desactivarán los trofeos para este perfil",
+            },
 
             -- Lovely patch: Custom thousands separator
             thousands_sep="··",
@@ -1970,6 +2011,14 @@ return {
         poker_hands={
             -- Consistency: Quintilla
             ["Flush Five"]="Quintilla de color",
+        },
+        tutorial={
+            -- Mistake: Missing space
+            bb_4={
+                "Si la derrotas, aumenta",
+                "la {C:attention}apuesta inicial{} y todas",
+                "las {C:attention}ciegas{} se vuelven más difíciles.",
+            },
         },
         v_dictionary={
             -- Mistake: Russian text

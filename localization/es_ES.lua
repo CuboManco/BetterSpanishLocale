@@ -555,6 +555,15 @@ return {
                     "un {E:1,C:attention}póker",
                 },
             },
+            -- Mistake: Removed comma before "u", missing "jugado", anotan -> anota
+            j_fibonacci={
+                name="Fibonacci",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "{C:attention}as{}, {C:attention}2{}, {C:attention}3{}, {C:attention}5{} u {C:attention}8{}",
+                    "jugado cuando anota",
+                },
+            },
             -- Mistake: Name changed
                 -- Previously it was "Carta sorpresa" ("Surprise card")
                 -- Now it's "Tarjeta didáctica" ("Educational card")
@@ -604,11 +613,12 @@ return {
             -- Mistake: Name changed
             -- Mistake: de -> al
             -- Consistency: $
+            -- Mistake: a cada -> de cada
             j_gift={
                 name="Tarjeta de regalo",
                 text={
                     "Agrega {C:money}#1#····${} al {C:attention}valor de venta",
-                    "a cada {C:attention}comodín{} y",
+                    "de cada {C:attention}comodín{} y",
                     "carta {C:attention}consumible{}",
                     "al final de la ronda",
                 },
@@ -1178,6 +1188,7 @@ return {
                 },
             },
             -- Consistency: $
+            -- Mistake: contiene -> contenga
             j_ticket={
                 name="Billete dorado",
                 text={
@@ -1186,7 +1197,7 @@ return {
                 },
                 unlock={
                     "Juega una mano de 5 cartas",
-                    "que contiene solo",
+                    "que contenga solo",
                     "cartas de {C:attention,E:1}oro{}",
                 },
             },
@@ -2010,10 +2021,11 @@ return {
                 },
             },
             -- Mistake: de mano -> mano
+            -- Mistake: Double negative (Rebaja -1)
             v_hieroglyph={
                 name="Jeroglífico",
                 text={
-                    "Rebaja {C:attention}-#1#{} la apuesta inicial,",
+                    "{C:attention}-#1#{} apuesta inicial,",
                     "{C:blue}-#1#{} mano",
                     "en cada ronda",
                 },
@@ -2098,6 +2110,19 @@ return {
                 unlock={
                     "Reduce el tamaño",
                     "de mano a {C:attention}#1#{} cartas",
+                },
+            },
+            -- Mistake: Double negative (Rebaja -1)
+            v_petroglyph={
+                name="Petroglifo",
+                text={
+                    "{C:attention}-#1#{} apuesta inicial,",
+                    "{C:red}-#1#{} descarte",
+                    "en cada ronda",
+                },
+                unlock={
+                    "Llega a la apuesta inicial",
+                    "nivel {E:1,C:attention}#1#",
                 },
             },
             -- Mistake: times more often
@@ -2250,11 +2275,15 @@ return {
 
             -- Mistake: "de baraja" -> "con barajas"
             k_deck_stake_wins="Victorias de pozo con barajas",
+            -- Mistake: Piedras -> piedra
+            k_plus_stone="+1 piedra",
 
             -- Mistake: "Round score" are two different lines, where "Round" is regular k_round.
             -- A Lovely patch to replace k_round with k_upper_round so it can be translated separately 
             k_upper_round="Puntuación",
             k_lower_score="de ronda",
+            -- Mistake: Missing ":"
+            ph_blind_reward="Recompensa: ",
 
             -- Lovely patch: Custom thousands separator
             thousands_sep="··",
@@ -2285,6 +2314,14 @@ return {
             ["Flush Five"]="Repóker de color",
             -- Consistency: Poker
             ["Five of a Kind"]="Repóker",
+        },
+        tutorial={
+            -- Mistake: Missing space
+            bb_4={
+                "Si la derrotas, aumenta",
+                "la {C:attention}apuesta inicial{} y todas",
+                "las {C:attention}ciegas{} se vuelven más difíciles.",
+            },
         },
         v_dictionary={
             -- Mistake: Multi. -> multi
