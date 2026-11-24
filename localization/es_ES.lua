@@ -349,7 +349,7 @@ return {
                 name="Comodín astuto",
                 text={
                     "{C:chips}+#1#{} fichas",
-                    "si la mano jugada contiene",
+                    "si la mano contiene",
                     "una {C:attention}doble pareja",
                 },
             },
@@ -384,7 +384,7 @@ return {
                 name="Comodín mañoso",
                 text={
                     "{C:chips}+#1#{} fichas",
-                    "si la mano jugada contiene",
+                    "si la mano contiene",
                     "un {C:attention}color",
                 },
             },
@@ -419,7 +419,7 @@ return {
                 name="Comodín ladino",
                 text={
                     "{C:chips}+#1#{} fichas",
-                    "si la mano jugada contiene",
+                    "si la mano contiene",
                     "una {C:attention}escalera",
                 },
             },
@@ -956,7 +956,7 @@ return {
                 name="Comodín artero",
                 text={
                     "{C:chips}+#1#{} fichas",
-                    "si la mano jugada contiene",
+                    "si la mano contiene",
                     "una {C:attention}pareja",
                 },
             },
@@ -1187,7 +1187,7 @@ return {
                 name="Comodín taimado",
                 text={
                     "{C:chips}+#1#{} fichas",
-                    "si la mano jugada contiene",
+                    "si la mano contiene",
                     "un {C:attention}trío",
                 },
             },
