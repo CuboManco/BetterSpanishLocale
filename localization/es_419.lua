@@ -2181,8 +2181,14 @@ return {
             b_skip_reward="Recompensa al omitir",
             -- Mistake: "de baraja" -> "con barajas"
             k_deck_stake_wins="Victorias de pozo con barajas",
+            -- Consistency: Lowercase
+            k_plus_planet="+1 planeta",
+            -- Consistency: Lowercase
+            k_plus_spectral="+1 espectral",
             -- Mistake: Piedras -> piedra
             k_plus_stone="+1 piedra",
+            -- Consistency: Lowercase
+            k_plus_tarot="+1 tarot",
 
             -- Mistake: "Round score" are two different lines, where "Round" is regular k_round.
             -- A Lovely patch to replace k_round with k_upper_round so it can be translated separately 
@@ -2193,6 +2199,8 @@ return {
                 "¡ATENCIÓN! Si desbloqueas la colección completa,",
                 "se desactivarán los trofeos para este perfil",
             },
+            -- Consistency: Presione -> Selecciona
+            ph_click_confirm="Selecciona de nuevo para confirmar",
 
             -- Lovely patch: Custom thousands separator
             thousands_sep="··",
@@ -2270,8 +2278,14 @@ return {
             },
         },
         v_dictionary={
+            -- Consistency: Lowercase
+            a_hands="+#1# manos",
+            -- Consistency: Order
+            a_handsize_minus="-#1# de tamaño de mano",
             -- Mistake: Russian text
             a_mult="+#1# multi",
+            -- Consistency: Order
+            a_mult_minus="-#1# multi",
             deck_preview_wheel_plural="Las cantidades pueden ser inferiores debido a las #1# cartas sacadas boca abajo",
             deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
             -- Consistency: $
