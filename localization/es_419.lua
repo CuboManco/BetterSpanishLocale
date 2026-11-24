@@ -649,22 +649,6 @@ return {
                     "con una {E:1,C:attention}#1#",
                 },
             },
-            -- Name changed
-            -- Consistency: Xmult
-            j_hit_the_road={
-                name="A la carretera",
-                text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{}",
-                    "por cada {C:attention}jota{}",
-                    "que se descarte en esta ronda",
-                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
-                },
-                unlock={
-                    "Descarta {E:1,C:attention}5",
-                    "{E:1,C:attention}jotas{}",
-                    "al mismo tiempo",
-                },
-            },
             -- Consistency: Actual
             -- Improved line breaks
             j_hologram={
