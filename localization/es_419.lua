@@ -1800,12 +1800,13 @@ return {
                 },
             },
             -- Mistake: Name changed
+            -- Consistency: $
             v_seed_money={
                 name="Capital inicial",
                 text={
                     "Aumenta el tope de",
                     "interés ganado en",
-                    "cada ronda a {C:money}$#1#{}",
+                    "cada ronda a {C:money}#1# ${}",
                 },
             },
             -- Mistake: times more often

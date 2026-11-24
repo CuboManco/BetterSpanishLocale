@@ -1761,6 +1761,14 @@ return {
                 },
             },
             -- Consistency: $
+            tag_economy={
+                name="Etiqueta de economía",
+                text={
+                    "Duplica el dinero",
+                    "{C:inactive}(Máx. de {C:money}#1#····${}{C:inactive})",
+                },
+            },
+            -- Consistency: $
             tag_garbage={
                 name="Etiqueta de basura",
                 text={
@@ -2228,6 +2236,8 @@ return {
         v_dictionary={
             deck_preview_wheel_plural="Las cantidades pueden ser inferiores debido a las #1# cartas sacadas boca abajo",
             deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
+            -- Consistency: $
+            interest="#1# de interés por cada #2# $ (#3# máx.)",
             -- Consistency: $
             remaining_discard_money="Descartes restantes (#1# $ cada uno)",
             -- Consistency: $
