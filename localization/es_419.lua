@@ -1884,10 +1884,6 @@ return {
             -- Mistake: Untranslated
             -- TODO: Doesn't seem to be used in The Ox for the collection
             ph_most_played="(mano más jugada)",
-            -- Consistency: $
-            remaining_discard_money="Descartes restantes (#1# $ cada uno)",
-            -- Consistency: $
-            remaining_hand_money="Manos restantes (#1# $ cada una)",
 
             -- Mistake: Aumentar -> Aumenta
             ph_up_ante_1="Aumenta apuesta inicial",
@@ -1901,6 +1897,10 @@ return {
         v_dictionary={
             deck_preview_wheel_plural="Las cantidades pueden ser inferiores debido a las #1# cartas sacadas boca abajo",
             deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
+            -- Consistency: $
+            remaining_discard_money="Descartes restantes (#1# $ cada uno)",
+            -- Consistency: $
+            remaining_hand_money="Manos restantes (#1# $ cada una)",
         },
         v_text={
             ch_c_all_eternal={
