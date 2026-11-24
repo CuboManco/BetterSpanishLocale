@@ -32,6 +32,7 @@ Comodines:
 - _Gros Michel_: «Banano» &rarr; «Gros Michel»
 - _Hack_: «Comediante» &rarr; «Comediante mediocre»
 - _Hit the Road_: «Al camino» &rarr; «A la carretera»
+- (Español de España) _Blackboard_: «Pizarrón» &rarr; «Pizarra»
 - (Español de México) _Card Sharp_: «Carta filosa» &rarr; «Fullero»
 
 Manos de póker:
@@ -52,7 +53,7 @@ Vales:
 
 - Las probabilidades ahora usan «entre» («1 en 3 probabilidades» &rarr; «Probabilidad de 1 entre 3»)
 - El número «1» se ha sustituido por los artículos «Un»/«Una» cuando era posible («1 Pareja» &rarr; «Una Pareja»)
-- Las descripciones con «Actual» ahora usan dos puntos («Actual +3 multi» &rarr; «Actual: +3 multi»)
+- Las descripciones con «Actual» ahora usan dos puntos e incluyen la unidad («Actual +3» &rarr; «Actual: +3 multi»)
 - Los cambios de la tienda ahora siempre se llaman renovaciones
 - Renombrado «Sticker» a «Pegatina»
 - (Español de España) El multiplicador de multi ahora siempre usa una X mayúscula (x1.25 &rarr; X1.25)
