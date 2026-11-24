@@ -177,9 +177,10 @@ return {
                     "las cartas de {E:1,C:planet}planeta{}",
                 },
             },
+            -- Mistake: Name changed
             -- Consistency: Capitalization
             j_blackboard={
-                name="Pizarrón",
+                name="Pizarra",
                 text={
                     "{X:red,C:white} X#1# {} multi si todas",
                     "las cartas en tu mano",
