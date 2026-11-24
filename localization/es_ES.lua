@@ -2461,6 +2461,51 @@ return {
             ph_up_ante_2="Aumenta todas las ciegas",
             ph_up_ante_3="Actualiza las ciegas",
         },
+        poker_hand_descriptions={
+            -- Mistake: Una -> Un
+            ["Flush House"]={
+                "Un trío y una pareja con",
+                "todas las cartas del mismo palo",
+            },
+            -- Mistake: 1 otra -> otra
+            ["Four of a Kind"]={
+                "4 cartas de la misma categoría. Pueden",
+                "jugarse con otra carta que no cuenta",
+            },
+            -- Mistake: Una -> Un
+            ["Full House"]={
+                "Un trío y una pareja",
+            },
+            -- Mistake: Missing "hasta"
+            Pair={
+                "2 cartas de la misma categoría. Pueden",
+                "jugarse con hasta otras 3 cartas que no cuentan",
+            },
+            -- Mistake: Braces -> parentheses (shown as is)
+            ["Royal Flush"]={
+                "5 cartas seguidas (valores consecutivos) con",
+                "todas las cartas del mismo palo",
+            },
+            -- Mistake: Braces -> parentheses (shown as is)
+            Straight={
+                "5 cartas seguidas (valores consecutivos)",
+            },
+            -- Mistake: Braces -> parentheses (shown as is)
+            ["Straight Flush"]={
+                "5 cartas seguidas (valores consecutivos) con",
+                "todas las cartas del mismo palo",
+            },
+            -- Mistake: Missing "hasta"
+            ["Three of a Kind"]={
+                "3 cartas de la misma categoría. Pueden",
+                "jugarse con hasta otras 2 cartas que no cuentan",
+            },
+            -- Mistake: 1 otra -> otra
+            ["Two Pair"]={
+                "2 pares de cartas de categorías diferentes, pueden",
+                "jugarse con otra carta que no cuenta",
+            },
+        },
         poker_hands={
             -- Consistency: Poker
             ["Flush Five"]="Repóker de color",
