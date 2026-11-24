@@ -127,10 +127,11 @@ return {
         },
         Enhanced={
             -- Consistency: $
+            -- Mistake: 3 -> #1#
             m_gold={
                 name="Carta de oro",
                 text={
-                    "{C:money}3····${} si esta",
+                    "{C:money}#1#····${} si esta",
                     "carta está en tu mano",
                     "al final de la ronda",
                 },
@@ -1679,12 +1680,13 @@ return {
                 },
             },
             -- Mistake: Missing ","
+            -- Mistake: -1 -> -#1# (it increases with each use)
             c_ectoplasm={
                 name="Ectoplasma",
                 text={
                     "Agrega {C:dark_edition}negativo{}",
                     "a un {C:attention}comodín al azar,",
-                    "{C:red}-1{} de tamaño de mano",
+                    "{C:red}-#1#{} de tamaño de mano",
                 },
             },
             -- Mistake: Missing "agrega"
