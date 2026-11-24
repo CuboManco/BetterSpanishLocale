@@ -75,11 +75,10 @@ return {
                     "Ciega muy grande",
                 },
             },
-            -- Consistency: entre
             bl_wheel={
                 name="La rueda",
                 text={
-                    " entre 7 cartas se saca",
+                    " de cada 7 cartas se saca",
                     "boca abajo",
                 },
             },
@@ -1901,6 +1900,15 @@ return {
         poker_hands={
             -- Consistency: Quintilla
             ["Flush Five"]="Quintilla de color",
+        },
+        v_dictionary={
+            deck_preview_wheel_plural="Las cantidades pueden ser inferiores debido a las #1# cartas sacadas boca abajo",
+            deck_preview_wheel_singular="Las cantidades pueden ser inferiores debido a #1# carta sacada boca abajo",
+        },
+        v_text={
+            ch_c_flipped_cards={
+                "{C:green}1 de cada #1#{} cartas se sacan boca abajo",
+            },
         },
     },
 }
