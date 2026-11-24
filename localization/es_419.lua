@@ -675,7 +675,7 @@ return {
                 unlock={
                     "En una mano,",
                     "gana al menos",
-                    "{E:1,C:attention}+#1#{} fichas",
+                    "{E:1,C:attention}#1#{} fichas",
                 },
             },
             -- Consistency: Actual
@@ -799,7 +799,7 @@ return {
                     "en tu baraja",
                 },
             },
-            -- Mistake: Duplicated "las", missing "mostradas" ("listed")
+            -- Mistake: Duplicated "las", missing "mostradas" ("listed"), removed "+" from unlock condition
             -- Consistency: entre
             j_oops={
                 name="Solo seises",
@@ -811,7 +811,7 @@ return {
                 unlock={
                     "En una mano,",
                     "gana al menos",
-                    "{E:1,C:attention}+#1#{} fichas",
+                    "{E:1,C:attention}#1#{} fichas",
                 },
             },
             -- Consistency: 1
