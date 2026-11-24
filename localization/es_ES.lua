@@ -177,6 +177,15 @@ return {
                     "las cartas de {E:1,C:planet}planeta{}",
                 },
             },
+            -- Consistency: Capitalization
+            j_blackboard={
+                name="Pizarrón",
+                text={
+                    "{X:red,C:white} X#1# {} multi si todas",
+                    "las cartas en tu mano",
+                    "son {C:spades}picas{} o {C:clubs}tréboles{}",
+                },
+            },
             -- Mistake: Unlock message
             -- Consistency: entre
             j_bloodstone={
@@ -577,12 +586,30 @@ return {
                     "tu baraja",
                 },
             },
+            -- Consistency: Capitalization
+            j_gluttenous_joker={
+                name="Comodín glotón",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "carta jugada con el palo",
+                    "de {C:clubs}tréboles{} cuando anota",
+                },
+            },
             -- Consistency: $
             j_golden={
                 name="Comodín dorado",
                 text={
                     "Gana {C:money}#1#····${}",
                     "al final de la ronda",
+                },
+            },
+            -- Consistency: Capitalization
+            j_greedy_joker={
+                name="Comodín codicioso",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "carta jugada con el palo",
+                    "de {C:diamonds}diamantes{} cuando anota",
                 },
             },
             -- Consistency: Actual
@@ -726,6 +753,15 @@ return {
                     "que se active una carta de la {C:attention}suerte{}",
                     "{C:green}con éxito{}",
                     "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                },
+            },
+            -- Consistency: Capitalization
+            j_lusty_joker={
+                name="Comodín lujurioso",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "carta jugada con el palo",
+                    "de {C:hearts}corazones{} cuando anota",
                 },
             },
             -- Consistency: 1
@@ -1189,6 +1225,15 @@ return {
                     "{C:chips}+#1#{} fichas",
                     "si la mano contiene",
                     "un {C:attention}trío",
+                },
+            },
+            -- Consistency: Capitalization
+            j_wrathful_joker={
+                name="Comodín irascible",
+                text={
+                    "{C:mult}+#1#{} multi por cada",
+                    "carta jugada con el palo",
+                    "de {C:spades}picas{} cuando anota",
                 },
             },
             -- Mistake: Missing space
