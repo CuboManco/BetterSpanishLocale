@@ -886,11 +886,12 @@ return {
             },
             -- Mistake: "listed" was translated as "list", removed "+" from unlock condition
             -- Consistency: entre, ej
+            -- Improved line breaks
             j_oops={
                 name="Solo seises",
                 text={
-                    "Duplica todas las {C:green,E:1,S:1.1}probabilidades",
-                    "{C:attention}mostradas",
+                    "Duplica todas las",
+                    "{C:green,E:1,S:1.1}probabilidades {C:attention}mostradas",
                     "{C:inactive}(ej: {C:green}1 entre 3{C:inactive} -> {C:green}2 entre 3{C:inactive})",
                 },
                 unlock={

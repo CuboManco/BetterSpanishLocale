@@ -799,12 +799,13 @@ return {
                     "en tu baraja",
                 },
             },
+            -- Mistake: Duplicated "las", missing "mostradas" ("listed")
             -- Consistency: entre
             j_oops={
                 name="Solo seises",
                 text={
-                    "Duplica {C:attention}todas las",
-                    "las {C:green,E:1,S:1.1}probabilidades",
+                    "Duplica todas las",
+                    "{C:green,E:1,S:1.1}probabilidades {C:attention}mostradas",
                     "{C:inactive}(ejemplo: {C:green}1 entre 3{C:inactive} -> {C:green}2 entre 3{C:inactive})",
                 },
                 unlock={
