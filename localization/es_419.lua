@@ -997,11 +997,12 @@ return {
                 },
             },
             -- Mistake: fix sizing
+            -- Mistake: X#1# -> X1 (#1# is the current value)
             -- Consistency: Actual, multi
             j_stencil={
                 name="Plantilla de comodín",
                 text={
-                    "Multi {X:red,C:white} X#1# {} por cada",
+                    "Multi {X:red,C:white} X1 {} por cada",
                     "ranura de {C:attention}comodín{} vacía",
                     "{s:0.8}Se incluye plantilla de comodín",
                     "{C:inactive}(Actual: {X:red,C:white} X#1# {C:inactive} multi)",
