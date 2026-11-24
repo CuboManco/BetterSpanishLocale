@@ -78,6 +78,14 @@ return {
             }
         },
         Blind={
+            -- Mistake: Missing "se sacan"
+            bl_mark={
+                name="La marca",
+                text={
+                    "Todas las cartas de figuras",
+                    "se sacan boca abajo",
+                },
+            },
             -- Consistency: $
             bl_ox={
                 name="El buey",
@@ -330,13 +338,14 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Mistake: Missing "su"
             j_ceremonial={
                 name="Daga ceremonial",
                 text={
                     "Cuando se selecciona la {C:attention}ciega{},",
                     "destruye al comodín de la derecha",
                     "y agrega para siempre el {C:attention}doble",
-                    "de valor de venta a este {C:red}multi",
+                    "de su valor de venta a este {C:red}multi",
                     "{C:inactive}(Actual: {C:mult}+#1#{C:inactive} multi)",
                 },
             },
@@ -454,12 +463,14 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Mistake: Missing "en tu baraja completa"
             j_drivers_license={
                 name="Permiso de conducir",
                 text={
                     "{X:mult,C:white} X#1# {} multi si",
                     "tienes al menos {C:attention}16",
                     "cartas mejoradas",
+                    "en tu baraja completa",
                     "{C:inactive}(Actual: {C:attention}#2#{C:inactive})",
                 },
                 unlock={
@@ -571,11 +582,13 @@ return {
                 },
             },
             -- Consistency: Actual, multi
+            -- Mistake: Missing "en esta partida"
             j_fortune_teller={
                 name="Adivino",
                 text={
                     "{C:red}+#1#{} multi por cada",
                     "carta de {C:purple}tarot{} usada",
+                    "en esta partida",
                     "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
                 },
             },
@@ -1663,6 +1676,16 @@ return {
                     "{C:red}-1{} de tamaño de mano",
                 },
             },
+            -- Mistake: Missing "agrega"
+            c_grim={
+                name="Lúgubre",
+                text={
+                    "Destruye {C:attention}1{} carta",
+                    "de tu mano al azar,",
+                    "agrega {C:attention}#1#{} {C:attention}ases mejorados",
+                    "a tu mano al azar",
+                },
+            },
             -- Consistency: $
             c_immolate={
                 name="Inmolación",
@@ -1805,11 +1828,12 @@ return {
                 },
             },
             -- Consistency: $
+            -- Mistake: Missing "jugada"
             tag_handy={
                 name="Etiqueta manual",
                 text={
                     "Otorga {C:money}#1#····${} por cada",
-                    "{C:blue}mano{} en esta partida",
+                    "{C:blue}mano{} jugada en esta partida",
                     "{C:inactive}(Otorgará {C:money}#2#····${}{C:inactive})",
                 },
             },
@@ -2277,6 +2301,10 @@ return {
         v_text={
             ch_c_all_eternal={
                 "Todos los comodines son {C:eternal}eternos{}",
+            },
+            -- Mistake: Missing "tu" and "actual"
+            ch_c_chips_dollar_cap={
+                "Las {C:blue}fichas{} no pueden superar tu {C:money}${} actual",
             },
             ch_c_discard_cost={
                 "Cada descarte cuesta {C:money}#1#····${}",

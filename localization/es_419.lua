@@ -75,6 +75,14 @@ return {
                     "Ciega muy grande",
                 },
             },
+            -- Mistake: Missing "se sacan"
+            bl_mark={
+                name="La marca",
+                text={
+                    "Todas las cartas de figuras",
+                    "se sacan boca abajo",
+                },
+            },
             bl_wheel={
                 name="La rueda",
                 text={
@@ -305,13 +313,14 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Mistake: Missing "su"
             j_ceremonial={
                 name="Daga ceremonial",
                 text={
                     "Cuando se selecciona la {C:attention}ciega{},",
                     "destruye al comodín de la derecha",
                     "y agrega para siempre el {C:attention}doble",
-                    "de valor de venta a este {C:red}multi",
+                    "de su valor de venta a este {C:red}multi",
                     "{C:inactive}(Actual: {C:mult}+#1#{C:inactive} multi)",
                 },
             },
@@ -411,11 +420,12 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Mistake: Missing "completa"
             j_drivers_license={
                 name="Licencia de conducir",
                 text={
-                    "Multi {X:mult,C:white} X#1# {} si la baraja",
-                    "tiene al menos {C:attention}16",
+                    "Multi {X:mult,C:white} X#1# {} si tu baraja",
+                    "completa tiene al menos {C:attention}16",
                     "cartas mejoradas",
                     "{C:inactive}(Actual: {C:attention}#2#{C:inactive})",
                 },
@@ -527,11 +537,13 @@ return {
                 },
             },
             -- Consistency: Actual, multi
+            -- Mistake: Missing "en esta partida"
             j_fortune_teller={
                 name="Adivino",
                 text={
                     "{C:red}+#1#{} multi por cada",
                     "carta de {C:purple}tarot{} usada",
+                    "en esta partida",
                     "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
                 },
             },
@@ -748,6 +760,20 @@ return {
                     "la {C:attention}ciega grande{}, obtiene {X:mult,C:white} X#1# {} multi",
                     "y {C:attention}destruye{} un comodín al azar",
                     "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
+                },
+            },
+            -- Mistake: Missing "la"
+            j_matador={
+                name="Matador",
+                text={
+                    "Gana {C:money}#1# ${} si la mano",
+                    "jugada activa la",
+                    "habilidad de la {C:attention}ciega jefe{}",
+                },
+                unlock={
+                    "Derrota a una ciega jefe",
+                    "en {E:1,C:attention}1 mano{} sin usar",
+                    "ningún descarte",
                 },
             },
             -- Improved line breaks
@@ -1958,6 +1984,10 @@ return {
         v_text={
             ch_c_all_eternal={
                 "Todos los comodines son {C:eternal}eternos{}",
+            },
+            -- Mistake: Missing "tu" and "actual"
+            ch_c_chips_dollar_cap={
+                "Las {C:blue}fichas{} no pueden superar tu {C:money}${} actual",
             },
             ch_c_flipped_cards={
                 "{C:green}1 de cada #1#{} cartas se sacan boca abajo",
