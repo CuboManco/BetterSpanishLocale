@@ -1090,14 +1090,14 @@ return {
                     "1 sola mano",
                 },
             },
-            -- Consistency: Capitalization
+            -- Consistency: Actual, Capitalization
             j_trousers={
                 name="Pantalones de repuesto",
                 text={
                     "Este comodín obtiene {C:mult}+#1#{} multi",
                     "si la mano jugada tiene",
                     "un {C:attention}doble par",
-                    "{C:inactive}(Actual {C:red}+#3#{C:inactive} multi)",
+                    "{C:inactive}(Actual: {C:red}+#3#{C:inactive} multi)",
                 },
             },
             -- Consistency: $
