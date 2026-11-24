@@ -307,7 +307,7 @@ return {
                 text={
                     "{C:chips}+#1#{} fichas",
                     "si la mano jugada contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}doble par",
                 },
             },
             -- Name changed. Reasoning:
@@ -342,7 +342,7 @@ return {
                 text={
                     "{C:chips}+#1#{} fichas",
                     "si la mano jugada contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}color",
                 },
             },
             -- Consistency: 1
@@ -351,7 +351,7 @@ return {
                 text={
                     "{C:red,s:1.1}+#1#{} multi",
                     "si la mano contiene",
-                    "una {C:attention}#2#",
+                    "una {C:attention}escalera",
                 },
             },
             -- Consistency: 1
@@ -360,7 +360,7 @@ return {
                 text={
                     "{C:chips}+#1#{} fichas",
                     "si la mano jugada contiene",
-                    "una {C:attention}#2#",
+                    "una {C:attention}escalera",
                 },
             },
             -- Consistency: 1
@@ -392,7 +392,7 @@ return {
                 text={
                     "{C:red,s:1.1}+#1#{} multi",
                     "si la mano contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}color",
                 },
             },
             -- Consistency: 1
@@ -401,12 +401,12 @@ return {
                 text={
                     "{X:mult,C:white} X#1#{} multi",
                     "si la mano contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}par",
                 },
                 unlock={
                     "Gana una partida",
                     "sin jugar",
-                    "un {E:1,C:attention}#1#",
+                    "un {E:1,C:attention}par",
                 },
             },
             -- Mistake: cartas de puntos --> cartas jugadas
@@ -434,12 +434,12 @@ return {
                 text={
                     "{X:mult,C:white} X#1#{} multi",
                     "si la mano contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}póker",
                 },
                 unlock={
                     "Gana una partida",
                     "sin jugar",
-                    "un {E:1,C:attention}#1#",
+                    "un {E:1,C:attention}póker",
                 },
             },
             -- Mistake: Name changed
@@ -636,7 +636,7 @@ return {
                 text={
                     "{C:red,s:1.1}+#1#{} multi",
                     "si la mano contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}par",
                 },
             },
             -- Consistency: Actual
@@ -655,7 +655,7 @@ return {
                 text={
                     "{C:red,s:1.1}+#1#{} multi",
                     "si la mano contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}doble par",
                 },
             },
             -- Consistency: Actual
@@ -845,13 +845,23 @@ return {
                     "o más",
                 },
             },
+            -- Consistency: Capitalization
+            j_seance={
+                name="Espiritismo",
+                text={
+                    "Si {C:attention}la mano de póker{} es una",
+                    "{C:attention}escalera corrida{}, genera una",
+                    "carta {C:spectral}espectral{} al azar",
+                    "{C:inactive}(Debe haber espacio)",
+                },
+            },
             -- Consistency: 1
             j_sly={
                 name="Comodín artero",
                 text={
                     "{C:chips}+#1#{} fichas",
                     "si la mano jugada contiene",
-                    "un {C:attention}#2#",
+                    "un {C:attention}par",
                 },
             },
             -- Mistake: Capitalization, trailing ",", substituted
@@ -1014,6 +1024,16 @@ return {
                     "1 sola mano",
                 },
             },
+            -- Consistency: Capitalization
+            j_trousers={
+                name="Pantalones de repuesto",
+                text={
+                    "Este comodín obtiene {C:mult}+#1#{} multi",
+                    "si la mano jugada tiene",
+                    "un {C:attention}doble par",
+                    "{C:inactive}(Actual {C:red}+#3#{C:inactive} multi)",
+                },
+            },
             -- Consistency: $
             j_vagabond={
                 name="Vagabundo",
@@ -1054,7 +1074,7 @@ return {
                 text={
                     "{C:chips}+#1#{} fichas",
                     "si la mano jugada contiene",
-                    "una {C:attention}#2#",
+                    "una {C:attention}tercia",
                 },
             },
             -- Consistency: Actual
@@ -1076,7 +1096,7 @@ return {
                 text={
                     "{C:red,s:1.1}+#1#{} multi",
                     "si la mano contiene",
-                    "una {C:attention}#2#",
+                    "una {C:attention}tercia",
                 },
             },
         },
