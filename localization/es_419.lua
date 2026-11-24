@@ -928,10 +928,11 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Mistake: Missing "Este comodín obtiene"
             j_runner={
                 name="Corredor",
                 text={
-                    "{C:chips}+#2#{} fichas",
+                    "Este comodín obtiene {C:chips}+#2#{} fichas",
                     "si la mano jugada",
                     "contiene una {C:attention}escalera{}",
                     "{C:inactive}(Actual: {C:chips}+#1#{C:inactive} fichas)",
@@ -1593,11 +1594,12 @@ return {
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
+            -- Mistake: "scales" is a verb
             stake_green={
                 name="Pozo verde",
                 text={
-                    "Escalas de puntos requeridas más rápidas",
-                    "para cada {C:attention}apuesta inicial",
+                    "La puntuación requerida aumenta",
+                    "más rápido en cada {C:attention}apuesta inicial",
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
@@ -1609,11 +1611,12 @@ return {
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
+            -- Mistake: "scales" is a verb
             stake_purple={
                 name="Pozo morado",
                 text={
-                    "Escalas de puntos requeridas más rápidas",
-                    "para cada {C:attention}apuesta inicial",
+                    "La puntuación requerida aumenta",
+                    "más rápido en cada {C:attention}apuesta inicial",
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
@@ -1906,6 +1909,8 @@ return {
             tiny_hands="Reduce tu baraja a 20 cartas o menos",
         },
         dictionary={
+            -- Mistake: Omitir ciega -> Recompensa al omitir
+            b_skip_reward="Recompensa al omitir",
             -- Mistake: "de baraja" -> "con barajas"
             k_deck_stake_wins="Victorias de pozo con barajas",
 

@@ -682,6 +682,15 @@ return {
                     "{C:inactive}(Debe haber espacio)",
                 },
             },
+            -- Mistake: otorga -> gana
+            j_hiker={
+                name="Senderista",
+                text={
+                    "Cada {C:attention}carta{} jugada",
+                    "gana de forma permanente",
+                    "{C:chips}+#1#{} fichas cuando anota",
+                },
+            },
             -- Name changed to "A la carretera"
             -- Consistency: Xmult, multi
             j_hit_the_road={
@@ -1005,10 +1014,11 @@ return {
                 },
             },
             -- Consistency: Actual
+            -- Mistake: Missing "Este comodín consigue"
             j_runner={
                 name="Corredor",
                 text={
-                    "{C:chips}+#2#{} fichas",
+                    "Este comodín consigue {C:chips}+#2#{} fichas",
                     "si la mano jugada",
                     "contiene una {C:attention}escalera{}",
                     "{C:inactive}(Actual: {C:chips}+#1#{C:inactive} fichas)",
@@ -1124,6 +1134,21 @@ return {
                     "Añade al multi el número de veces",
                     "que se haya jugado la {C:attention}mano de póker{}",
                     "en esta partida",
+                },
+            },
+            -- Mistake: Missing "demás"
+            j_swashbuckler={
+                name="Aventurero",
+                text={
+                    "Añade al multi el valor de venta",
+                    "de todos los demás",
+                    "{C:attention}comodines{} que tengas",
+                    "{C:inactive}(Actual: {C:mult}+#1#{C:inactive} de multi)",
+                },
+                unlock={
+                    "Vende un total de",
+                    "{C:attention,E:1}#1#{} cartas de comodín",
+                    "{C:inactive}(#2#)",
                 },
             },
             -- Consistency: Actual
@@ -1709,11 +1734,12 @@ return {
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
+            -- Mistake: "scales" is a verb
             stake_green={
                 name="Pozo verde",
                 text={
-                    "Escalas de puntos requeridas más rápidas",
-                    "para cada {C:attention}apuesta inicial",
+                    "La puntuación requerida aumenta",
+                    "más rápido en cada {C:attention}apuesta inicial",
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
@@ -1725,11 +1751,12 @@ return {
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
+            -- Mistake: "scales" is a verb
             stake_purple={
                 name="Pozo morado",
                 text={
-                    "Escalas de puntos requeridas más rápidas",
-                    "para cada {C:attention}apuesta inicial",
+                    "La puntuación requerida aumenta",
+                    "más rápido en cada {C:attention}apuesta inicial",
                     "{s:0.8}Se aplican todos los pozos anteriores",
                 },
             },
@@ -2192,6 +2219,8 @@ return {
             tiny_hands="Reduce tu baraja a 20 cartas o menos",
         },
         dictionary={
+            -- Mistake: Omitir ciega -> Recompensa al omitir
+            b_skip_reward="Recompensa al omitir",
             -- Mod config
             better_esp_use_malverk="Usar Malverk",
 
