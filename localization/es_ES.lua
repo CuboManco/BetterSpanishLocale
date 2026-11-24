@@ -2427,6 +2427,8 @@ return {
             nest_egg="Consigue 400 $ o más en una sola partida",
             -- Mistake: para -> antes de superar
             roi="Compra 5 vales antes de superar la apuesta inicial 4",
+            -- Reworded
+            tiny_hands="Reduce tu baraja a 20 cartas o menos",
         },
         achievement_names={
             -- Replaced non-breaking space by regular space (font does not render them)
@@ -2435,8 +2437,6 @@ return {
             _10k="10 K",
             -- Mistake: Aumentador -> Gran aumento
             ante_upper="¡Gran aumento de apuesta inicial!",
-            -- Reworded
-            tiny_hands="Reduce tu baraja a 20 cartas o menos",
         },
         dictionary={
             -- Mistake: Omitir ciega -> Recompensa al omitir
