@@ -252,6 +252,15 @@ return {
                     "{C:inactive}(Actual: multi {X:mult,C:white} X#2# {C:inactive})",
                 },
             },
+            -- Mistake: Name changed
+            j_card_sharp={
+                name="Fullero",
+                text={
+                    "{X:mult,C:white} X#1#{} multi si",
+                    "se jugó la {C:attention}mano de póker{}",
+                    "en esta ronda",
+                },
+            },
             -- Mistake: remove trailing ","
             j_cartomancer={
                 name="Cartomante",
