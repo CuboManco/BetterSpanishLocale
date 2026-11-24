@@ -197,14 +197,14 @@ return {
                 },
             },
             -- Mistake: Unlock message
-            -- Consistency: entre
+            -- Consistency: entre, multi
             j_bloodstone={
                 name="Heliotropo",
                 text={
                     "Probabilidad de {C:green}#1# entre #2#{} de que",
                     "las cartas jugadas con el palo",
                     "de {C:hearts}corazones{} otorguen",
-                    "multi {X:mult,C:white} X#3# {} cuando anotan",
+                    "{X:mult,C:white} X#3# {} multi cuando anotan",
                 },
                 unlock={
                     "Debes tener al menos {E:1,C:attention}#1#",
@@ -221,13 +221,13 @@ return {
                     "{C:inactive}(Actual: {C:chips}+#2#{C:inactive} fichas)",
                 },
             },
-            -- Consistency: $
+            -- Consistency: $, multi
             j_bootstraps={
                 name="Botas",
                 text={
-                    "{C:mult}+#1#{} de multi por cada",
+                    "{C:mult}+#1#{} multi por cada",
                     "{C:money}#2#····${} que tengas",
-                    "{C:inactive}(Actual: {C:mult}+#3#{C:inactive} de multi)",
+                    "{C:inactive}(Actual: {C:mult}+#3#{C:inactive} multi)",
                 },
                 unlock={
                     "Debes tener al menos {E:1,C:attention}#1#",
@@ -264,27 +264,27 @@ return {
                     "de otorgar {C:money}2····${} cuando anotan",
                 },
             },
-            -- Consistency: Actual, Xmult
+            -- Consistency: Actual, Xmult, multi
             j_caino={
                 name="Canio",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{}",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi",
                     "cuando una carta de {C:attention}figura{}",
                     "queda destruida",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
                 unlock={
                     "{E:1,s:1.3}¿?",
                 },
             },
-            -- Consistency: Actual
+            -- Consistency: Actual, multi
             j_campfire={
                 name="Fogata",
                 text={
-                    "Este comodín gana multi {X:mult,C:white}X#1#{}",
+                    "Este comodín gana {X:mult,C:white}X#1#{} multi",
                     "por cada carta {C:attention}vendida{}, se restablece",
                     "cuando se derrota a la {C:attention}ciega jefe{}",
-                    "{C:inactive}(Actual: multi {X:mult,C:white} X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
             },
             -- Improved line breaks
@@ -547,12 +547,13 @@ return {
             -- Mistake: Name changed
                 -- Previously it was "Carta sorpresa" ("Surprise card")
                 -- Now it's "Tarjeta didáctica" ("Educational card")
+            -- Consistency: multi
             j_flash={
                 name="Tarjeta didáctica",
                 text={
-                    "Este comodín consigue {C:mult}+#1#{} de multi",
+                    "Este comodín consigue {C:mult}+#1#{} multi",
                     "por cada {C:attention}renovación{} de la tienda",
-                    "{C:inactive}(Actual: {C:mult}+#2#{C:inactive} de multi)",
+                    "{C:inactive}(Actual: {C:mult}+#2#{C:inactive} multi)",
                 },
             },
             -- Consistency: Xmult
@@ -602,14 +603,14 @@ return {
             -- Mistake:
                 -- In the unlock condition, "Glass card" cannot be pluralized correctly if it's injected
                 -- Thus, it was replaced by the literal string
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_glass={
                 name="Comodín de vidrio",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{}",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi",
                     "por cada {C:attention}carta de vidrio",
                     "que se destruya",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
                 unlock={
                     "Debes tener al menos {E:1,C:attention}#1#",
@@ -682,11 +683,11 @@ return {
                 },
             },
             -- Name changed to "A la carretera"
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_hit_the_road={
                 name="A la carretera",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{}",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi",
                     "por cada {C:attention}jota{}",
                     "que se descarte en esta ronda",
                     "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
@@ -762,14 +763,14 @@ return {
                     "una {C:attention}pareja",
                 },
             },
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_lucky_cat={
                 name="Gato de la suerte",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{} cada vez",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi cada vez",
                     "que se active una carta de la {C:attention}suerte{}",
                     "{C:green}con éxito{}",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Consistency: Capitalization
@@ -1194,12 +1195,13 @@ return {
                 },
             },
             -- Mistake: Trailing ","
+            -- Consistency: multi
             j_triboulet={
                 name="Triboulet",
                 text={
                     "Los {C:attention}reyes{} y las",
                     "{C:attention}reinas{} jugados otorgan",
-                    "multi {X:mult,C:white} X#1# {} cuando anotan",
+                    "{X:mult,C:white} X#1# {} multi cuando anotan",
                 },
                 unlock={
                     "{E:1,s:1.3}¿?",
@@ -1297,14 +1299,14 @@ return {
                 },
             },
             -- Mistake: Missing space
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_yorick={
                 name="Yorick",
                 text={
                     "Este comodín consigue",
-                    "un multi {X:mult,C:white}X#1#{} por cada",
+                    "{X:mult,C:white}X#1#{} multi por cada",
                     "{C:attention}#2#{C:inactive} [#3#]{} cartas que descartes",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#4# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#4# {C:inactive} multi)",
                 },
                 unlock={
                     "{E:1,s:1.3}¿?",

@@ -162,14 +162,14 @@ return {
                 },
             },
             -- Mistake: Unlock message
-            -- Consistency: entre
+            -- Consistency: entre, multi
             j_bloodstone={
                 name="Heliotropo",
                 text={
                     "Probabilidad de {C:green}#1# entre #2#{} de que",
                     "las cartas jugadas con el palo",
                     "de {C:hearts}corazones{} otorguen",
-                    "multi {X:mult,C:white} X#3# {} cuando anotan",
+                    "{X:mult,C:white} X#3# {} multi cuando anotan",
                 },
                 unlock={
                     "Debes tener al menos {E:1,C:attention}#1#",
@@ -186,13 +186,13 @@ return {
                     "{C:inactive}(Actual: {C:chips}+#2#{C:inactive} fichas)",
                 },
             },
-            -- Consistency: $
+            -- Consistency: $, multi
             j_bootstraps={
                 name="Botas",
                 text={
-                    "{C:mult}+#1#{} de multi por cada",
+                    "{C:mult}+#1#{} multi por cada",
                     "{C:money}#2# ${} que tengas",
-                    "{C:inactive}(Actual: {C:mult}+#3#{C:inactive} de multi)",
+                    "{C:inactive}(Actual: {C:mult}+#3#{C:inactive} multi)",
                 },
                 unlock={
                     "Debes tener al menos {E:1,C:attention}#1#",
@@ -242,14 +242,14 @@ return {
                     "{E:1,s:1.3}¿?",
                 },
             },
-            -- Consistency: Actual
+            -- Consistency: Actual, multi
             j_campfire={
                 name="Fogata",
                 text={
-                    "Este comodín gana multi {X:mult,C:white}X#1#{}",
+                    "Este comodín gana {X:mult,C:white}X#1#{} multi",
                     "por cada carta {C:attention}vendida{}, se restablece",
                     "cuando se derrota a la {C:attention}ciega jefe{}",
-                    "{C:inactive}(Actual: multi {X:mult,C:white} X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
             },
             -- Mistake: Name changed
@@ -565,22 +565,22 @@ return {
                     "tu baraja",
                 },
             },
-            -- Consistency: Capitalization
+            -- Consistency: Capitalization, multi
             j_gluttenous_joker={
                 name="Comodín glotón",
                 text={
                     "Las cartas jugadas",
                     "del palo {C:clubs}tréboles{} otorgan",
-                    "multi {C:mult}+#1#{} cuando anotan",
+                    "{C:mult}+#1#{} multi cuando anotan",
                 },
             },
-            -- Consistency: Capitalization
+            -- Consistency: Capitalization, multi
             j_greedy_joker={
                 name="Comodín codicioso",
                 text={
                     "Las cartas jugadas",
                     "del palo {C:diamonds}diamantes{} otorgan",
-                    "multi {C:mult}+#1#{} cuando anotan",
+                    "{C:mult}+#1#{} multi cuando anotan",
                 },
             },
             -- Consistency: Actual
@@ -664,12 +664,13 @@ return {
                 },
             },
             -- Mistake: Fix sizing, remove trailing ",", remove "+" from unlock condition
+            -- Consistency: multi
             j_idol={
                 name="El ídolo",
                 text={
                     "Cada {C:attention}#2# de",
                     "{V:1}#3#{} jugado otorga",
-                    "multi {X:mult,C:white} X#1# {} cuando anota",
+                    "{X:mult,C:white} X#1# {} multi cuando anota",
                     "{s:0.8}La carta cambia en cada ronda",
                 },
                 unlock={
@@ -712,13 +713,13 @@ return {
                     "{C:inactive}(Actual: {X:mult,C:white} X#2# {C:inactive} multi)",
                 },
             },
-            -- Consistency: Capitalization
+            -- Consistency: Capitalization, multi
             j_lusty_joker={
                 name="Comodín lujurioso",
                 text={
                     "Las cartas jugadas",
                     "del palo {C:hearts}corazones{} otorgan",
-                    "multi {C:mult}+#1#{} cuando anotan",
+                    "{C:mult}+#1#{} multi cuando anotan",
                 },
             },
             -- Consistency: 1
@@ -786,12 +787,13 @@ return {
                 },
             },
             -- Mistake: Unlock message
+            -- Consistency: multi
             j_onyx_agate={
                 name="Ágata ónix",
                 text={
                     "Las cartas jugadas",
                     "de {C:clubs}tréboles{} otorgan",
-                    "multi {C:mult}+#1#{} cuando anotan",
+                    "{C:mult}+#1#{} multi cuando anotan",
                 },
                 unlock={
                     "Debes tener al menos {E:1,C:attention}#1#",
@@ -1072,12 +1074,13 @@ return {
                 },
             },
             -- Mistake: Trailing ","
+            -- Consistency: multi
             j_triboulet={
                 name="Triboulet",
                 text={
                     "Los {C:attention}reyes{} y las",
                     "{C:attention}reinas{} jugados otorgan",
-                    "multi {X:mult,C:white} X#1# {} cuando anotan",
+                    "{X:mult,C:white} X#1# {} multi cuando anotan",
                 },
                 unlock={
                     "{E:1,s:1.3}¿?",
@@ -1164,13 +1167,13 @@ return {
                     "una {C:attention}tercia",
                 },
             },
-            -- Consistency: Capitalization
+            -- Consistency: Capitalization, multi
             j_wrathful_joker={
                 name="Comodín irascible",
                 text={
                     "Las cartas jugadas",
                     "del palo {C:spades}espadas{} otorgan",
-                    "multi {C:mult}+#1#{} cuando anotan",
+                    "{C:mult}+#1#{} multi cuando anotan",
                 },
             },
             -- Consistency: Actual
