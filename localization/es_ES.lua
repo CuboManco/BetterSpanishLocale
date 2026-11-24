@@ -1109,11 +1109,12 @@ return {
                 },
             },
             -- Consistency: multi
+            -- Consistency: en tu mano
             j_shoot_the_moon={
                 name="Disparo a la luna",
                 text={
                     "Cada {C:attention}reina{}",
-                    "que tengas en la mano",
+                    "que tengas en tu mano",
                     "otorga {C:mult}+#1#{} multi",
                 },
                 unlock={
@@ -1449,6 +1450,16 @@ return {
                     "Usaste este comodín",
                     "para ganar en la dificultad",
                     "{C:attention}Pozo negro{}",
+                },
+            },
+            -- Consistency: en tu mano
+            blue_seal={
+                name="Sello azul",
+                text={
+                    "Crea la carta de {C:planet}planeta{}",
+                    "para la última {C:attention}mano de póker{} jugada",
+                    "de la ronda si la {C:attention}tienes{} en tu mano",
+                    "{C:inactive}(Debe haber espacio)",
                 },
             },
             -- Consistency: Pegatina

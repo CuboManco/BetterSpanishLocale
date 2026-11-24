@@ -1085,6 +1085,20 @@ return {
                     "{C:inactive}(Debe haber espacio)",
                 },
             },
+            -- Consistency: en tu mano
+            j_shoot_the_moon={
+                name="Disparo a la luna",
+                text={
+                    "Cada {C:attention}reina{}",
+                    "que tengas en tu mano",
+                    "otorga {C:mult}+#1#{} multi",
+                },
+                unlock={
+                    "Juega todos los {E:1,C:attention}corazones",
+                    "en tu baraja en",
+                    "una sola ronda",
+                },
+            },
             -- Consistency: 1
             j_sly={
                 name="Comodín artero",
@@ -1395,6 +1409,16 @@ return {
                     "Usaste este comodín",
                     "para ganar en la dificultad",
                     "{C:attention}Pozo negro{}",
+                },
+            },
+            -- Consistency: en tu mano
+            blue_seal={
+                name="Sello azul",
+                text={
+                    "Crea la carta de {C:planet}planeta{}",
+                    "para la última {C:attention}mano de póker{}",
+                    "de la ronda jugada si {C:attention}la tienes{} en tu mano",
+                    "{C:inactive}(Debe haber espacio)",
                 },
             },
             -- Consistency: Pegatina
