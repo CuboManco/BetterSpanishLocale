@@ -143,6 +143,15 @@ return {
                     "las cartas de {E:1,C:planet}planeta{}",
                 },
             },
+            -- Consistency: multi
+            j_baron={
+                name="Barón",
+                text={
+                    "Cada {C:attention}rey{}",
+                    "en tu mano",
+                    "otorga {X:mult,C:white} X#1# {} multi",
+                },
+            },
             -- Consistency: Capitalization
             j_blackboard={
                 name="Pizarrón",
@@ -437,6 +446,16 @@ return {
                     "al final de la ronda",
                 },
             },
+            -- Consistency: multi
+            j_erosion={
+                name="Erosión",
+                text={
+                    "Multi {C:red}+#1#{} por cada",
+                    "carta debajo de {C:attention}#3#{}",
+                    "en la baraja completa",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
+                },
+            },
             -- Consistency: 1
             j_family={
                 name="La familia",
@@ -476,13 +495,13 @@ return {
                     "nivel {E:1,C:attention}#1#",
                 },
             },
-            -- Consistency: Actual
+            -- Consistency: Actual, multi
             j_fortune_teller={
                 name="Adivino",
                 text={
                     "{C:red}+#1#{} multi por cada",
                     "carta de {C:purple}tarot{} usada",
-                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive})",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
                 },
             },
             -- Mistake: Name changed
@@ -948,14 +967,14 @@ return {
                 },
             },
             -- Mistake: fix sizing
-            -- Consistency: Actual
+            -- Consistency: Actual, multi
             j_stencil={
                 name="Plantilla de comodín",
                 text={
                     "Multi {X:red,C:white} X#1# {} por cada",
                     "ranura de {C:attention}comodín{} vacía",
                     "{s:0.8}Se incluye plantilla de comodín",
-                    "{C:inactive}(Actual: {X:red,C:white} X#1# {C:inactive})",
+                    "{C:inactive}(Actual: {X:red,C:white} X#1# {C:inactive} multi)",
                 },
             },
             -- tamaño -> de tamaño
@@ -1080,13 +1099,14 @@ return {
                 },
             },
             -- Mistake: Wording
+            -- Consistency: multi
             j_vampire={
                 name="Vampiro",
                 text={
                     "Este comodín obtiene {X:mult,C:white}X#1#{} multi",
                     "por cada {C:attention}carta mejorada{} que anote,",
                     "elimina la {C:attention}mejora{} de la carta",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Mistake: Description was wrong

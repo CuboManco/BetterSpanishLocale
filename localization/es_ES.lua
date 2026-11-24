@@ -177,6 +177,15 @@ return {
                     "las cartas de {E:1,C:planet}planeta{}",
                 },
             },
+            -- Consistency: multi
+            j_baron={
+                name="Barón",
+                text={
+                    "Cada {C:attention}rey{}",
+                    "en tu mano",
+                    "otorga {X:mult,C:white} X#1# {} multi",
+                },
+            },
             -- Mistake: Name changed
             -- Consistency: Capitalization
             j_blackboard={
@@ -384,9 +393,9 @@ return {
                 name="Constelación",
                 text={
                     "Este comodín consigue",
-                    "un multi {X:mult,C:white}X#1#{} cada vez",
+                    "{X:mult,C:white}X#1#{} multi cada vez",
                     "que se use una carta de {C:planet}planeta{}",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Consistency: 1
@@ -499,6 +508,16 @@ return {
                     "al final de la ronda",
                 },
             },
+            -- Consistency: multi
+            j_erosion={
+                name="Erosión",
+                text={
+                    "Multi {C:red}+#1#{} por cada",
+                    "carta debajo de {C:attention}#3#{}",
+                    "en la baraja completa",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
+                },
+            },
             -- Consistency: $
             j_faceless={
                 name="Comodín sin cara",
@@ -548,13 +567,13 @@ return {
                     "nivel {E:1,C:attention}#1#",
                 },
             },
-            -- Consistency: Actual
+            -- Consistency: Actual, multi
             j_fortune_teller={
                 name="Adivino",
                 text={
                     "{C:red}+#1#{} multi por cada",
                     "carta de {C:purple}tarot{} usada",
-                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive})",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
                 },
             },
             -- Mistake: Name changed
@@ -697,14 +716,14 @@ return {
                     "al mismo tiempo",
                 },
             },
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_hologram={
                 name="Holograma",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{} cada vez",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi cada vez",
                     "que se añada una {C:attention}carta de juego{}",
                     "a tu baraja",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Mistake: Fix sizing, remove trailing ",", remove "+" from unlock condition
@@ -775,14 +794,14 @@ return {
                 },
             },
             -- consigues -> consigue
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_madness={
                 name="Locura",
                 text={
                     "Al seleccionar una {C:attention}ciega pequeña{} o",
-                    "{C:attention}grande{}, consigue un multi {X:mult,C:white}X#1#{}",
+                    "{C:attention}grande{}, consigue {X:mult,C:white}X#1#{} multi",
                     "y {C:attention}destruye{} un comodín al azar",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Consistency: $
@@ -842,15 +861,15 @@ return {
                 },
             },
             -- Mistake: El -> Este
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_obelisk={
                 name="Obelisco",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{}",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi",
                     "por cada mano {C:attention}consecutiva{} jugada",
                     "sin usar tu {C:attention}mano de póker",
                     "que hayas jugado más",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Mistake: Unlock message
@@ -896,6 +915,16 @@ return {
                     "una {E:1,C:attention}#1#",
                 },
             },
+            -- Consistency: multi
+            j_red_card={
+                name="Tarjeta roja",
+                text={
+                    "Este comodín consigue",
+                    "{C:red}+#1#{} multi cuando te saltes",
+                    "un {C:attention}paquete potenciador{}",
+                    "{C:inactive}(Actual: {C:red}+#2#{C:inactive} multi)",
+                },
+            },
             -- Consistency: $, entre
             j_reserved_parking={
                 name="Estacionamiento reservado",
@@ -904,6 +933,17 @@ return {
                     "en tu mano tiene",
                     "una probabilidad de {C:green}#2# entre #3#{}",
                     "de otorgar {C:money}#1#····${}",
+                },
+            },
+            -- Consistency: multi
+            j_ride_the_bus={
+                name="Al autobús",
+                text={
+                    "Este comodín consigue {C:mult}+#1#{} multi",
+                    "por cada mano {C:attention}consecutiva{}",
+                    "que se haya jugado",
+                    "sin una carta de {C:attention}figura{} que puntúe",
+                    "{C:inactive}(Actual: {C:mult}+#2#{C:inactive} multi)",
                 },
             },
             -- Mistake: Extra space
@@ -1028,10 +1068,10 @@ return {
             j_steel_joker={
                 name="Comodín de acero",
                 text={
-                    "Otorga un multi {X:mult,C:white}X#1#{}",
+                    "Otorga {X:mult,C:white}X#1#{} multi",
                     "por cada {C:attention}carta de acero",
                     "en la {C:attention}baraja completa",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Consistency: Actual
@@ -1041,7 +1081,7 @@ return {
                     "{X:red,C:white} X1 {} multi por cada",
                     "ranura de {C:attention}comodín{} vacía",
                     "{s:0.8}Plantilla de comodín incluida",
-                    "{C:inactive}(Actual: {X:red,C:white} X#1# {C:inactive})",
+                    "{C:inactive}(Actual: {X:red,C:white} X#1# {C:inactive} multi)",
                 },
             },
             -- tamaño -> de tamaño
@@ -1178,10 +1218,10 @@ return {
             j_trousers={
                 name="Pantalones de repuesto",
                 text={
-                    "Este comodín consigue {C:mult}+#1#{} de multi",
+                    "Este comodín consigue {C:mult}+#1#{} multi",
                     "si la mano jugada contiene",
                     "una {C:attention}doble pareja",
-                    "{C:inactive}(Actual: {C:red}+#3#{C:inactive} de multi)",
+                    "{C:inactive}(Actual: {C:red}+#3#{C:inactive} multi)",
                 },
             },
             -- Consistency: $
@@ -1194,14 +1234,14 @@ return {
                 },
             },
             -- Mistake: Missing space, rephrasing
-            -- Consistency: Xmult
+            -- Consistency: Xmult, multi
             j_vampire={
                 name="Vampiro",
                 text={
-                    "Este comodín consigue un multi {X:mult,C:white}X#1#{}",
+                    "Este comodín consigue {X:mult,C:white}X#1#{} multi",
                     "por cada {C:attention}carta mejorada{} que anote",
                     "y elimina la {C:attention}mejora de la carta",
-                    "{C:inactive}(Actual: multi {X:mult,C:white}X#2# {C:inactive})",
+                    "{C:inactive}(Actual: {X:mult,C:white}X#2# {C:inactive} multi)",
                 },
             },
             -- Mistake: Description was wrong
