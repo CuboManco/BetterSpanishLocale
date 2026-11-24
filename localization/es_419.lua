@@ -58,6 +58,14 @@ return {
                     "en cada ronda",
                 },
             },
+            -- Mistake: "extra" was highlighted
+            b_yellow={
+                name="Baraja amarilla",
+                text={
+                    "Comienza con",
+                    "{C:money}#1# ${} extra",
+                },
+            },
         },
         Blind={
             -- Mistake: Wording
@@ -1784,6 +1792,14 @@ return {
             },
         },
         Tag={
+            -- Mistake: planet -> spectral
+            tag_ethereal={
+                name="Etiqueta etérea",
+                text={
+                    "Otorga gratis",
+                    "un {C:spectral}paquete espectral",
+                },
+            },
             -- Mistake: Wording
             -- Consistency: próximo -> siguiente
             tag_foil={
@@ -1849,6 +1865,16 @@ return {
                     "Mejora {C:attention}#1#{} cartas",
                     "seleccionadas a",
                     "{C:attention}cartas multi",
+                },
+            },
+            -- Mistake: "a excepción de" was not scaled
+            c_fool={
+                name="El loco",
+                text={
+                    "Genera la última",
+                    "carta de {C:tarot}tarot{} o de {C:planet}planeta{}",
+                    "usada en esta partida",
+                    "{s:0.8}a excepción de {s:0.8,C:tarot}El loco",
                 },
             },
             -- Consistency: formatting

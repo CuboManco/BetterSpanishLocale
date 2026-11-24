@@ -1883,6 +1883,14 @@ return {
                     "comienzan en {C:money}0····${}",
                 },
             },
+            -- Mistake: planet -> spectral
+            tag_ethereal={
+                name="Etiqueta etérea",
+                text={
+                    "Otorga gratis",
+                    "un {C:spectral}paquete espectral",
+                },
+            },
             -- Mistake: Missing space, wording
             tag_foil={
                 name="Etiqueta laminada",
@@ -2018,6 +2026,16 @@ return {
                     "Mejora {C:attention}#1#{} cartas",
                     "seleccionadas a",
                     "{C:attention}cartas multi",
+                },
+            },
+            -- Mistake: "a excepción de" was not scaled
+            c_fool={
+                name="El loco",
+                text={
+                    "Genera la última",
+                    "carta de {C:tarot}tarot{} o de {C:planet}planeta{}",
+                    "usada en esta partida",
+                    "{s:0.8}a excepción de {s:0.8,C:tarot}El loco",
                 },
             },
             -- Consistency: formatting
@@ -2156,6 +2174,21 @@ return {
                     "Las cartas {C:dark_edition}laminadas{}, {C:dark_edition}holográficas{}",
                     "y {C:dark_edition}polícromas{}",
                     "aparecen {C:attention}#1# X{} más a menudo",
+                },
+            },
+            -- Mistake: dark_edition -> attention, removed comma before "y/o"
+            v_illusion={
+                name="Ilusión",
+                text={
+                    "Las {C:attention}cartas de juego{} en la tienda",
+                    "puede que tengan una {C:enhanced}mejora{},",
+                    "una {C:dark_edition}edición{} y/o un {C:attention}sello",
+                },
+                unlock={
+                    "Compra un total",
+                    "de {C:attention}#1#{} cartas de juego",
+                    "en la tienda",
+                    "{C:inactive}(#2#)",
                 },
             },
             -- Replaced non-breaking space by regular space (font does not render them)
