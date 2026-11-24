@@ -140,7 +140,7 @@ return {
             },
         },
         Joker={
-            -- Consistency: entre
+            -- Consistency: entre; Reworded
             j_8_ball={
                 name="Bola 8",
                 text={
