@@ -182,7 +182,7 @@ return {
                 name="Barón",
                 text={
                     "Cada {C:attention}rey{}",
-                    "en tu mano",
+                    "que tengas en tu mano",
                     "otorga {X:mult,C:white} X#1# {} multi",
                 },
             },
@@ -828,12 +828,13 @@ return {
                 },
             },
             -- Improved line breaks
+            -- en la mano -> que tengas en tu mano
             j_mime={
                 name="Mimo",
                 text={
                     "Reactiva todas las",
                     "habilidades de las cartas",
-                    "{C:attention}en {C:attention}la mano{}",
+                    "{C:attention}que tengas en tu mano{}",
                 },
             },
             -- Replaced non-breaking space by regular space (font does not render them)
@@ -913,6 +914,15 @@ return {
                     "Gana una partida",
                     "sin jugar",
                     "una {E:1,C:attention}#1#",
+                },
+            },
+            -- en la mano -> en tu mano
+            j_raised_fist={
+                name="Puño en alto",
+                text={
+                    "Añade el {C:attention}doble{} de la categoría",
+                    "de la carta con la categoría {C:attention}más baja{}",
+                    "que tengas en tu mano al multi",
                 },
             },
             -- Consistency: multi
